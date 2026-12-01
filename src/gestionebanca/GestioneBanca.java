@@ -1,20 +1,26 @@
 package gestionebanca;
 
+import java.util.Scanner;
+
 public class GestioneBanca{
     public static void main(String args[]){
-        System.out.println(" [0] Apertura banca");
-        Conto contoComune = new Conto(50);
-        Cliente c1 = new Cliente(contoComune);
-        Cliente c2 = new Cliente(contoComune);
-        c1.start();
-        c2.start();
-        try{
-            Thread.sleep(1500);
+        Scanner sc = new Scanner(System.in);
+        System.out.println("----Gestione Conto----");
+        System.out.println("----Fai una scelta----");
+        do{
+            System.out.println("1. Autenticati come correntista"); //richiede verifica identità
+            System.out.println("0 Esci");
+            System.out.println("Inserisci la tua scelta: ");
+            scelta = sc.nextInt();
+
+            switch (scelta){
+                case 1:
+
+            }
+
+        }while(scelta != 0){
+
         }
-        catch(InterruptedException e){
-            System.err.println("[0] Errore nello sleep!");
-        }
-         System.out.println(" [0] Chiusura banca");
     }
 }
 
